@@ -38,9 +38,7 @@ a shared whiteboard and file transfer. It works peer to peer. It has no central 
   Indonesian, Japanese, Chinese (Simplified). The translations are made by an AI and can contain errors.
 - **One file.** `Concilium.exe` is self-contained. You do not need to install .NET.
 
-<p align="center">
-  <img src="https://yourimageshare.com/ib/Fved3ApajG" width="800" alt="Example Demo">
-</p>
+[![Image - Fved3ApajG](https://yourimageshare.com/ib/Fved3ApajG.gif)](https://yourimageshare.com/ib/Fved3ApajG)
 
 ## Requirements
 
