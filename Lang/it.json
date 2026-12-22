@@ -1,0 +1,11 @@
+{
+ "meta": {
+  "code": "it",
+  "name": "Italiano",
+  "plural": "one-other",
+  "rtl": false,
+  "font": "Segoe UI",
+  "order": 10
+ },
+ "strings": {}
+}

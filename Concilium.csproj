@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Concilium</AssemblyName>
+    <Version>1.0.0</Version>
+    <Product>Concilium</Product>
+    <Authors>Danilo De Simone, Dino Apicella</Authors>
+    <Company>Danilo De Simone, Dino Apicella</Company>
+    <Copyright>Copyright (C) 2026 Danilo De Simone, Dino Apicella. AGPL-3.0-or-later</Copyright>
+    <Description>Stanza vocale peer-to-peer</Description>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>Concilium.ico</ApplicationIcon>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <PredefinedCulturesOnly>false</PredefinedCulturesOnly>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ogni lingua è un file Lang/<codice>.json incorporato: per aggiungerne una basta aggiungere il file -->
+    <EmbeddedResource Include="Lang\*.json" />
+    <EmbeddedResource Include="Concilium.ico" LogicalName="Concilium.ico" />
+    <!-- gli avvisi di terze parti viaggiano dentro l'exe: licenze MIT e BSD vogliono l'avviso insieme al programma -->
+    <EmbeddedResource Include="THIRD-PARTY-NOTICES.md" LogicalName="THIRD-PARTY-NOTICES.md" />
+    <EmbeddedResource Include="LICENSE.txt" LogicalName="LICENSE.txt" />
+    <EmbeddedResource Include="licenses\dotnet-LICENSE.txt" LogicalName="dotnet-LICENSE.txt" />
+    <EmbeddedResource Include="licenses\dotnet-THIRD-PARTY-NOTICES.txt" LogicalName="dotnet-THIRD-PARTY-NOTICES.txt" />
+    <Using Include="Concilium.Tr" Static="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <PackageReference Include="Concentus" Version="2.2.2" />
+  </ItemGroup>
+
+</Project>
